@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<title>Logo de ferrodash</title>
+<rect width="256" height="256" rx="56" fill="#1F1F21"/>
+<path d="M38 98L78 72L116 82L206 40" fill="none" stroke="#2FCB8B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 156Q178 156 188 124" fill="none" stroke="#C2410C" stroke-width="13" stroke-linecap="round"/>
+<g transform="translate(108 152) rotate(-9)">
+<path d="M-56 8L-58 -10L-46 -18L-43 -33L-26 -34L-15 -46L0 -38L15 -46L26 -34L43 -33L46 -18L58 -10L56 8C56 32 34 44 0 44C-34 44 -56 32 -56 8Z" fill="#FF6A2B" stroke="#FF6A2B" stroke-width="10" stroke-linejoin="round"/>
+<ellipse cx="-19" cy="-9" rx="12" ry="15" fill="#1B1B1F"/><ellipse cx="21" cy="-9" rx="12" ry="15" fill="#1B1B1F"/>
+<circle cx="-15" cy="-14" r="5" fill="#F2F2F0"/><circle cx="25" cy="-14" r="5" fill="#F2F2F0"/>
+</g>
+<g fill="#F2F2F0">
+<rect x="34" y="188" width="56" height="36" rx="7"/>
+<rect x="100" y="174" width="56" height="50" rx="7"/>
+<rect x="166" y="142" width="56" height="82" rx="7"/>
+</g>
+<!-- pincel: la punta está en el origen -->
+<g transform="translate(204 41) rotate(10)">
+<rect x="-6.5" y="44" width="13" height="42" rx="6.5" fill="#F2F2F0"/>
+<path d="M-9 17H9Q13 25 12 36H-12Q-13 25 -9 17Z" fill="#F2F2F0"/>
+<path d="M0 -4C4 5 8 11 10 19H-10C-8 11 -4 5 0 -4Z" fill="#2FCB8B"/>
+<rect x="-12" y="34" width="24" height="13" rx="3" fill="#B9BABF"/>
+</g>
+<path transform="translate(190 117) rotate(-80)" d="M-1 0L16 -9A18 18 0 1 0 16 9Z" fill="#FF6A2B" stroke="#FF6A2B" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(48 169) rotate(-80)" stroke-linejoin="round">
+<path d="M-1 0L16 -9A18 18 0 1 0 16 9Z" fill="#1F1F21" stroke="#1F1F21" stroke-width="16"/>
+<path d="M-1 0L16 -9A18 18 0 1 0 16 9Z" fill="#FF6A2B" stroke="#FF6A2B" stroke-width="4"/>
+</g>
+</svg>
